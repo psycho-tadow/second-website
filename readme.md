@@ -20,3 +20,5 @@ Currently, I am expanding my skills in Python, SQL, Statistics, Machine Learning
 - Building a strong Data Science portfolio
 
 📫 Feel free to connect and explore my repositories!
+
+Let me walk u through
